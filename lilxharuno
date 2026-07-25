@@ -1,0 +1,52 @@
+/* Type selector */
+body {
+    background-color: #f0f8ff;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+}
+
+
+/* ID selector */
+#title {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    border: 3px solid #0f172a;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+
+/* Class selector */
+.intro {
+    background-color: #dbeafe;
+    border: 2px solid #2563eb;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+
+/* Another class selector */
+.box {
+    background-color: #ffffff;
+    border: 2px solid #60a5fa;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+
+/* Class selector */
+.skills {
+    background-color: #bfdbfe;
+    border: 2px solid #1d4ed8;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+/* Type selector */
+h2 {
+    color: #1e40af;
+}
